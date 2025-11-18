@@ -26,7 +26,7 @@ class RemoteDataSourceImpl implements RemoteDataSource {
 
       final uri = Uri.parse(url);
       final response =
-      await _client.get(uri).timeout(const Duration(seconds: 50));
+      await _client.get(uri).timeout(const Duration(seconds: 60));
 
       if (response.statusCode != 200) {
         throw ServerException(
